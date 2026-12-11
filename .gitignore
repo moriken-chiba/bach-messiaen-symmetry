@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+node_modules/
+paper/*.html
+.venv/
+.DS_Store
+Thumbs.db
